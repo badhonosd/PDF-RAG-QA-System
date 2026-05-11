@@ -22,5 +22,5 @@ questions from PDF documents using hybrid search and a local LLM.
 - Multi-PDF upload and querying
 - Auto-detection & auto-indexing of new PDFs
 - Case-insensitive query handling
-- Bangla + English language support
+- Bangla + English+ language and Table without Table support
 - Source tracking (file, page, relevance score)
